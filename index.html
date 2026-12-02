@@ -1,0 +1,494 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Surprise ❤️</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: radial-gradient(circle at top, #ffe3ed, #ffc4d6 45%, #f6a9c4);
+      color: #7d2147;
+    }
+
+    .card {
+      width: min(92vw, 480px);
+      padding: 42px 28px;
+      text-align: center;
+      background: rgba(255, 255, 255, .88);
+      border: 1px solid rgba(255, 255, 255, .8);
+      border-radius: 28px;
+      box-shadow: 0 20px 60px rgba(128, 32, 74, .18);
+      position: relative;
+      z-index: 2;
+    }
+
+    .heart {
+      font-size: 66px;
+      animation: beat 1.1s infinite;
+      display: inline-block;
+    }
+
+    @keyframes beat {
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      15% {
+        transform: scale(1.18);
+      }
+
+      30% {
+        transform: scale(1);
+      }
+
+      45% {
+        transform: scale(1.12);
+      }
+    }
+
+    h1 {
+      margin: 12px 0 8px;
+      font-size: clamp(28px, 7vw, 38px);
+    }
+
+    p {
+      line-height: 1.6;
+      color: #98506e;
+      margin: 10px 0 24px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      border: 0;
+      border-radius: 999px;
+      padding: 13px 27px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform .18s, box-shadow .18s;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(125, 33, 71, .18);
+    }
+
+    #yes {
+      color: white;
+      background: linear-gradient(135deg, #ff4f87, #e72f70);
+    }
+
+    #no {
+      color: #a04468;
+      background: #ffe3ed;
+    }
+
+    #reply {
+      display: none;
+      margin-top: 24px;
+      font-size: 20px;
+      font-weight: 700;
+      color: #e72f70;
+    }
+
+    .float {
+      position: fixed;
+      bottom: -40px;
+      pointer-events: none;
+      opacity: .75;
+      animation: rise linear forwards;
+      z-index: 1;
+    }
+
+    @keyframes rise {
+      to {
+        transform: translateY(-110vh) rotate(25deg);
+        opacity: 0;
+      }
+    }
+
+    .tiny {
+      font-size: 12px;
+      color: #bd7893;
+      margin-top: 25px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <div class="heart">❤️</div>
+    <h1>ស្រលាញ់បងអត់ ❤️</h1>
+    <p>អូនដឹងអត់ថា បងស្រឡាញ់អូនប៉ុណ្ណា?.<br>Admin Bro Leang 🥺</p>
+    <div class="buttons">
+      <button id="yes" type="button">ព្រម! 💖</button>
+      <button id="no" type="button">អត់ 🙈</button>
+    </div>
+    <div id="reply" role="status">YAY! រៀបការម៉ងហូវ 💕🥰</div>
+    <div class="tiny">Hey you eh eh eh ✨</div>
+  </main>
+  <script>
+    const yes = document.getElementById('yes');
+    const no = document.getElementById('no');
+    const reply = document.getElementById('reply');
+
+    function heartBurst(count = 24) {
+      const symbols = ['❤️', '💗', '💕', '💖', '✨'];
+      for (let i = 0; i < count; i++) {
+        const el = document.createElement('span');
+        el.className = 'float';
+        el.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+        el.style.left = Math.random() * 100 + 'vw';
+        el.style.fontSize = (16 + Math.random() * 24) + 'px';
+        el.style.animationDuration = (3 + Math.random() * 4) + 's';
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 7500);
+      }
+    }
+    yes.addEventListener('click', () => {
+      reply.style.display = 'block';
+      yes.textContent = 'Awww! ❤️';
+      no.style.display = 'none';
+      heartBurst(45);
+    });
+    no.addEventListener('click', () => {
+      no.textContent = 'ហីមិចបានអត់ 🥺';
+      heartBurst(10);
+    });
+    setInterval(() => {
+      if (document.visibilityState === 'visible') heartBurst(2);
+    }, 1800);
+  </script>
+</body>
+
+</html> -->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Surprise ❤️</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: radial-gradient(circle at top, #ffe3ed, #ffc4d6 45%, #f6a9c4);
+      color: #7d2147;
+    }
+
+    .card {
+      width: min(92vw, 480px);
+      padding: 42px 28px;
+      text-align: center;
+      background: rgba(255, 255, 255, .88);
+      border: 1px solid rgba(255, 255, 255, .8);
+      border-radius: 28px;
+      box-shadow: 0 20px 60px rgba(128, 32, 74, .18);
+      position: relative;
+      z-index: 2;
+    }
+
+    .heart {
+      font-size: 66px;
+      animation: beat 1.1s infinite;
+      display: inline-block;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      15% { transform: scale(1.18); }
+      30% { transform: scale(1); }
+      45% { transform: scale(1.12); }
+    }
+
+    h1 {
+      margin: 12px 0 8px;
+      font-size: clamp(28px, 7vw, 38px);
+    }
+
+    p {
+      line-height: 1.6;
+      color: #98506e;
+      margin: 10px 0 24px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      border: 0;
+      border-radius: 999px;
+      padding: 13px 27px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform .18s, box-shadow .18s;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(125, 33, 71, .18);
+    }
+
+    #yes {
+      color: white;
+      background: linear-gradient(135deg, #ff4f87, #e72f70);
+    }
+
+    #no {
+      color: #a04468;
+      background: #ffe3ed;
+    }
+
+    #reply {
+      display: none;
+      margin-top: 24px;
+      font-size: 20px;
+      font-weight: 700;
+      color: #e72f70;
+    }
+
+    .float {
+      position: fixed;
+      bottom: -40px;
+      pointer-events: none;
+      opacity: .75;
+      animation: rise linear forwards;
+      z-index: 1;
+    }
+
+    @keyframes rise {
+      to {
+        transform: translateY(-110vh) rotate(25deg);
+        opacity: 0;
+      }
+    }
+
+    .tiny {
+      font-size: 12px;
+      color: #bd7893;
+      margin-top: 25px;
+    }
+
+    /* JUMPSCARE */
+    #jumpscare {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #000;
+      color: red;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 20px;
+      animation: scareFlash .12s infinite alternate;
+    }
+
+    #jumpscare.show {
+      display: flex;
+    }
+
+    #scaryFace {
+      font-size: clamp(130px, 35vw, 280px);
+      filter: drop-shadow(0 0 25px red);
+      animation: shake .08s infinite;
+    }
+
+    #jumpscare h1 {
+      color: red;
+      font-size: clamp(30px, 8vw, 65px);
+      text-shadow: 0 0 20px red;
+    }
+
+    #jumpscare p {
+      color: white;
+      font-size: 18px;
+    }
+
+    @keyframes scareFlash {
+      from { background: #000; }
+      to { background: #350000; }
+    }
+
+    @keyframes shake {
+      0% { transform: translate(5px, -5px) rotate(-5deg); }
+      50% { transform: translate(-5px, 5px) rotate(5deg); }
+      100% { transform: translate(5px, 5px) rotate(-5deg); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="card">
+    <div class="heart">❤️</div>
+
+    <h1>ស្រលាញ់បងអត់ ❤️</h1>
+
+    <p>
+      អូនដឹងអត់ថា បងស្រឡាញ់អូនប៉ុណ្ណា?<br>
+      Admin Bro Leang 🥺
+    </p>
+
+    <div class="buttons">
+      <button id="yes" type="button">ព្រម! 💖</button>
+      <button id="no" type="button">អត់ 🙈</button>
+    </div>
+
+    <div id="reply" role="status">
+      YAY! រៀបការម៉ងហូវ 💕🥰
+    </div>
+
+    <div class="tiny">Hey you eh eh eh ✨</div>
+  </main>
+
+  <!-- JUMPSCARE SCREEN -->
+  <div id="jumpscare">
+    <div id="scaryFace">👹</div>
+    <h1>អត់ស្រឡាញ់មែន?! 💀</h1>
+    <p>YOU SHOULD HAVE CLICKED YES!!! 😈</p>
+  </div>
+
+  <script>
+    const yes = document.getElementById('yes');
+    const no = document.getElementById('no');
+    const reply = document.getElementById('reply');
+    const jumpscare = document.getElementById('jumpscare');
+
+    function heartBurst(count = 24) {
+      const symbols = ['❤️', '💗', '💕', '💖', '✨'];
+
+      for (let i = 0; i < count; i++) {
+        const el = document.createElement('span');
+
+        el.className = 'float';
+        el.textContent = symbols[
+          Math.floor(Math.random() * symbols.length)
+        ];
+
+        el.style.left = Math.random() * 100 + 'vw';
+        el.style.fontSize = (16 + Math.random() * 24) + 'px';
+        el.style.animationDuration = (3 + Math.random() * 4) + 's';
+
+        document.body.appendChild(el);
+
+        setTimeout(() => el.remove(), 7500);
+      }
+    }
+
+    // YES BUTTON
+    yes.addEventListener('click', () => {
+      reply.style.display = 'block';
+      yes.textContent = 'Awww! ❤️';
+      no.style.display = 'none';
+
+      heartBurst(45);
+    });
+
+    // NO BUTTON - JUMPSCARE
+    let scareRunning = false;
+
+    no.addEventListener('click', () => {
+      if (scareRunning) return;
+
+      scareRunning = true;
+      jumpscare.classList.add('show');
+
+      // Create scary synthesized sound
+      try {
+        const AudioContextClass =
+          window.AudioContext || window.webkitAudioContext;
+
+        const audio = new AudioContextClass();
+
+        if (audio.state === 'suspended') {
+          audio.resume();
+        }
+
+        const oscillator = audio.createOscillator();
+        const gain = audio.createGain();
+
+        oscillator.type = 'sawtooth';
+
+        oscillator.frequency.setValueAtTime(
+          900, audio.currentTime
+        );
+
+        oscillator.frequency.exponentialRampToValueAtTime(
+          90, audio.currentTime + 1.5
+        );
+
+        gain.gain.setValueAtTime(0.7, audio.currentTime);
+
+        gain.gain.exponentialRampToValueAtTime(
+          0.01, audio.currentTime + 1.5
+        );
+
+        oscillator.connect(gain);
+        gain.connect(audio.destination);
+
+        oscillator.start();
+        oscillator.stop(audio.currentTime + 1.5);
+
+        oscillator.onended = () => audio.close();
+      } catch (error) {
+        console.log('Audio unavailable:', error);
+      }
+
+      // Return to love page after 3 seconds
+      setTimeout(() => {
+        jumpscare.classList.remove('show');
+        no.textContent = 'អត់ 🙈';
+        scareRunning = false;
+      }, 3000);
+    });
+
+    // FLOATING HEARTS
+    setInterval(() => {
+      if (document.visibilityState === 'visible') {
+        heartBurst(2);
+      }
+    }, 1800);
+  </script>
+
+</body>
+</html>
